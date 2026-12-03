@@ -39,3 +39,10 @@
 .case.ironova .iron-story>.iron-role,.case.ironova .iron-story>.iron-adaptive{grid-template-columns:1fr;gap:32px}.case.ironova .iron-three{grid-template-columns:1fr;gap:8px;margin-top:28px}
 .case.ironova .iron-three article{padding:24px 0 12px}.case.ironova .iron-figure{margin-top:28px;border-radius:10px}.case.ironova .iron-next{padding:48px 22px;margin-top:64px}
 }
+
+/* Show the product first, then explain the 3D character and announcement work. */
+.case.ironova .iron-cover.iron-intro-video video{aspect-ratio:16/9;object-fit:contain;background:#000}
+.case.ironova .iron-screen-detail{display:block;width:100%;height:auto;overflow:hidden}
+.case.ironova .iron-character{max-width:1000px}
+.case.ironova .iron-character video{aspect-ratio:4/3;object-fit:contain;background:#000}
+.case.ironova .iron-components{max-width:1120px}

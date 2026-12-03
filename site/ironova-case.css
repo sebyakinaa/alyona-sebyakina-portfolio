@@ -46,3 +46,15 @@
 .case.ironova .iron-character{max-width:1000px}
 .case.ironova .iron-character video{aspect-ratio:4/3;object-fit:contain;background:#000}
 .case.ironova .iron-components{max-width:1120px}
+
+/* Original interactive WebGL artwork from the supplied announcement archive. */
+.case.ironova .iron-character.iron-interactive{max-width:1120px;overflow:visible}
+.case.ironova .iron-scene-shell{position:relative;overflow:hidden;border-radius:20px;background:#000}
+.case.ironova .iron-scene{position:relative;width:100%;height:clamp(360px,49vw,620px);background:#000 url('assets/ironova/cover.png') center/cover no-repeat;touch-action:pan-y;cursor:grab}
+.case.ironova .iron-scene canvas{border-radius:0}
+.case.ironova .iron-scene:active{cursor:grabbing}
+.case.ironova .iron-scene:focus-visible{outline:2px solid #68afff;outline-offset:-3px}
+.case.ironova .iron-scene-toggle{position:absolute;z-index:2;right:18px;top:18px;border:1px solid #ffffff44;border-radius:24px;padding:10px 16px;background:#07101dbd;color:#eef6ff;font:inherit;font-size:14px;cursor:pointer;backdrop-filter:blur(10px)}
+.case.ironova .iron-scene-toggle[hidden]{display:none}
+.case.ironova .iron-interactive figcaption{font-size:16px;line-height:1.5;color:var(--iron-muted);margin-top:16px;text-align:center}
+@media(max-width:700px){.case.ironova .iron-scene-shell{border-radius:12px}.case.ironova .iron-scene{height:460px}.case.ironova .iron-scene-toggle{right:12px;top:12px}}

@@ -146,3 +146,9 @@
 .case.ironova .iron-choice-row{gap:26px}
 .case.ironova .iron-library-group{padding:24px 0 28px}
 }
+
+/* Name, character story and interactive artwork form one full-width section. */
+.case.ironova .iron-story>section.iron-brand-block{padding:0}
+.case.ironova .iron-brand-copy{padding:88px 6vw 0}
+.case.ironova .iron-brand-block>.iron-interactive{width:100%;max-width:none;margin:44px 0 0;padding:0;border:0;border-radius:0}
+@media(max-width:700px){.case.ironova .iron-brand-copy{padding:60px 22px 0}}

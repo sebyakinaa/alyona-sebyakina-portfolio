@@ -223,3 +223,5 @@
 .folder-ironova .studio-sticker img{position:absolute;top:0;left:-2.5%;display:block;width:103.2%;height:100%;max-width:none;object-fit:fill;opacity:1;transform:none!important}
 .folder-ironova .studio-sticker::after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 .7px 0 #ffffff60;pointer-events:none}
 @media(max-width:700px){.folder-ironova .studio-sticker{top:48%;right:8%;width:15%;max-width:64px}}
+
+.case-type:has(>span){display:flex;flex-wrap:wrap;gap:8px 24px}

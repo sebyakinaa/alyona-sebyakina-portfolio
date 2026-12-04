@@ -66,3 +66,39 @@
 .case.ironova .iron-after-figure{margin-top:38px}
 .case.ironova .iron-story>section#workflow{padding-bottom:30px}
 .case.ironova .iron-copy{max-width:980px}
+
+/* Edge-to-edge character scene, merging into the next section. */
+.case.ironova .iron-story>.iron-interactive{width:100%;max-width:none;margin:56px 0 0;border:0;border-radius:0;padding:0}
+.case.ironova .iron-interactive .iron-scene-shell{border-radius:0;background:#000}
+.case.ironova .iron-interactive .iron-scene{height:100svh;min-height:640px;border-radius:0;background-color:#000;cursor:default}
+.case.ironova .iron-interactive .iron-scene-shell::after{content:"";position:absolute;inset:auto 0 0;height:32%;background:linear-gradient(to bottom,transparent,#0b0c0e);pointer-events:none;z-index:1}
+/* Curated UI-kit excerpts from the original Figma components. */
+.case.ironova .iron-kit{max-width:1200px;margin:48px auto 0}
+.case.ironova .iron-kit-group{padding:42px;border:1px solid #252b35;border-radius:24px;background:radial-gradient(ellipse at 50% 0,#17213180,transparent 65%),#0f1115;margin-top:24px}
+.case.ironova .iron-kit-heading{margin-bottom:36px}
+.case.ironova .iron-kit-heading h3{font-size:28px;margin:0 0 10px}
+.case.ironova .iron-kit-heading p{font-size:17px;line-height:1.5;color:var(--iron-muted);max-width:650px;margin:0}
+.case.ironova .iron-state-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.case.ironova .iron-state{display:flex;flex-direction:column;gap:24px}
+.case.ironova .iron-state>span{font-size:15px;color:#aab1bd}
+.case.ironova .iron-state img{display:block;width:100%;height:auto;max-height:none;object-fit:contain;border:0;border-radius:0;background:none;margin:0;box-shadow:none}
+.case.ironova .iron-modal-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px;align-items:start}
+.case.ironova .iron-kit-item{padding:0;margin:0;border:0;border-radius:0;background:none;box-shadow:none;overflow:visible}
+.case.ironova .iron-kit-item img{display:block;width:100%;height:auto;max-height:none;object-fit:contain;border:0;border-radius:0;box-shadow:none;margin:0}
+.case.ironova .iron-email{width:100%;max-width:440px;margin:0 auto}
+.case.ironova .iron-kit-item figcaption{font-size:15px;line-height:1.5;color:#aab1bd;margin-top:18px;text-align:left}
+.case.ironova .iron-menu-group{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.case.ironova .iron-menu-group .iron-kit-heading{margin:0}
+.case.ironova .iron-menu-group .iron-kit-item{width:100%;max-width:340px;justify-self:center}
+@media(max-width:700px){
+.case.ironova .iron-interactive .iron-scene{height:100svh;min-height:580px}
+.case.ironova .iron-kit-group{padding:24px 20px;border-radius:18px}
+.case.ironova .iron-kit-heading h3{font-size:24px}
+.case.ironova .iron-state-grid,.case.ironova .iron-modal-grid,.case.ironova .iron-menu-group{grid-template-columns:1fr;gap:32px}
+.case.ironova .iron-state{gap:16px;padding-bottom:24px;border-bottom:1px solid #252b35}
+.case.ironova .iron-state:last-child{padding-bottom:0;border-bottom:0}
+.case.ironova .iron-kit-heading{margin-bottom:28px}
+}
+
+.case.ironova .iron-state img{clip-path:inset(0 round 6px)}
+.case.ironova .iron-kit-item img{clip-path:inset(0 round 5%)}

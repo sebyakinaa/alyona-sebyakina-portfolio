@@ -227,9 +227,13 @@
 .case-type:has(>span){display:flex;flex-wrap:wrap;gap:8px 24px}
 
 /* University project stamps use the supplied HSE mark at sticker size. */
-.folder-card .hse-sticker{position:absolute;z-index:3;top:51%;right:8%;width:14%;max-width:66px;aspect-ratio:1;display:block;padding:0;overflow:hidden;background:#14346c;border:1px solid #ffffff73;border-radius:50%;box-shadow:0 1px 1.5px #172b4326;transform:rotate(8deg);pointer-events:none}
-.folder-card .hse-sticker img{display:block;width:100%;height:100%;max-width:none;object-fit:contain;opacity:1;transform:none!important}
-.folder-card .hse-sticker::after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 .7px 0 #ffffff60;pointer-events:none}
+.folder-card .school-sticker{position:absolute;z-index:3;top:51%;right:8%;width:14%;max-width:66px;aspect-ratio:1;display:block;padding:0;overflow:hidden;background:#14346c;border:1px solid #ffffff73;border-radius:50%;box-shadow:0 1px 1.5px #172b4326;transform:rotate(8deg);pointer-events:none}
+.folder-card .school-sticker img{display:block;width:100%;height:100%;max-width:none;object-fit:contain;opacity:1;transform:none!important}
+.folder-card .school-sticker::after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 .7px 0 #ffffff60;pointer-events:none}
 .folder-sleep .hse-sticker{transform:rotate(-7deg)}
-.folder-your-meal .hse-sticker{transform:rotate(5deg)}
-@media(max-width:700px){.folder-card .hse-sticker{top:48%;right:8%;width:15%;max-width:64px}}
+.folder-your-meal .skillbox-sticker{transform:rotate(5deg)}
+@media(max-width:700px){.folder-card .school-sticker{top:48%;right:8%;width:15%;max-width:64px}}
+
+/* Crop only the surrounding paper margin; keep the supplied Skillbox artwork. */
+.folder-card .skillbox-sticker{background:#4910ff}
+.folder-card .skillbox-sticker img{position:absolute;left:-23.26%;top:-22.67%;width:145.35%;height:145.35%;max-width:none;object-fit:fill}

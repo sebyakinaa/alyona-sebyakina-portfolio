@@ -225,3 +225,11 @@
 @media(max-width:700px){.folder-ironova .studio-sticker{top:48%;right:8%;width:15%;max-width:64px}}
 
 .case-type:has(>span){display:flex;flex-wrap:wrap;gap:8px 24px}
+
+/* University project stamps use the supplied HSE mark at sticker size. */
+.folder-card .hse-sticker{position:absolute;z-index:3;top:51%;right:8%;width:14%;max-width:66px;aspect-ratio:1;display:block;padding:0;overflow:hidden;background:#14346c;border:1px solid #ffffff73;border-radius:50%;box-shadow:0 1px 1.5px #172b4326;transform:rotate(8deg);pointer-events:none}
+.folder-card .hse-sticker img{display:block;width:100%;height:100%;max-width:none;object-fit:contain;opacity:1;transform:none!important}
+.folder-card .hse-sticker::after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 .7px 0 #ffffff60;pointer-events:none}
+.folder-sleep .hse-sticker{transform:rotate(-7deg)}
+.folder-your-meal .hse-sticker{transform:rotate(5deg)}
+@media(max-width:700px){.folder-card .hse-sticker{top:48%;right:8%;width:15%;max-width:64px}}

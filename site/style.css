@@ -238,9 +238,10 @@
 .folder-card .skillbox-sticker{background:#4910ff}
 .folder-card .skillbox-sticker img{position:absolute;left:-23.26%;top:-22.67%;width:145.35%;height:145.35%;max-width:none;object-fit:fill}
 
-/* Each folder gets a casually placed, individually rotated sticker. */
-.folder-ironova{--sticker-top:46%;--sticker-right:5%;--sticker-angle:-15deg}
-.folder-rest{--sticker-top:auto;--sticker-bottom:10%;--sticker-right:9%;--sticker-angle:12deg}
-.folder-sleep{--sticker-top:42%;--sticker-left:9%;--sticker-right:auto;--sticker-angle:22deg}
-.folder-your-meal{--sticker-top:54%;--sticker-right:27%;--sticker-angle:-19deg}
-.folder-card .school-sticker,.folder-ironova .studio-sticker{top:var(--sticker-top,51%);bottom:var(--sticker-bottom,auto);left:var(--sticker-left,auto);right:var(--sticker-right,8%);transform:rotate(var(--sticker-angle,-9deg))}
+/* Keep stickers together on the right, with small handmade offsets. */
+.folder-ironova{--sticker-top:50%;--sticker-angle:-12deg}
+.folder-rest{--sticker-top:52%;--sticker-angle:9deg}
+.folder-sleep{--sticker-top:49%;--sticker-angle:16deg}
+.folder-your-meal{--sticker-top:51%;--sticker-angle:-17deg}
+.folder-card .school-sticker,.folder-ironova .studio-sticker{top:var(--sticker-top,51%);bottom:auto;left:auto;right:8%;transform:rotate(var(--sticker-angle,-9deg))}
+@media(max-width:700px){.folder-card .school-sticker,.folder-ironova .studio-sticker{top:calc(var(--sticker-top,51%) - 3%)}}

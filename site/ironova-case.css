@@ -58,3 +58,11 @@
 .case.ironova .iron-scene-toggle[hidden]{display:none}
 .case.ironova .iron-interactive figcaption{font-size:16px;line-height:1.5;color:var(--iron-muted);margin-top:16px;text-align:center}
 @media(max-width:700px){.case.ironova .iron-scene-shell{border-radius:12px}.case.ironova .iron-scene{height:460px}.case.ironova .iron-scene-toggle{right:12px;top:12px}}
+
+/* Editorial captions and full interface context. */
+.case.ironova .iron-screen{border:1px solid #34383e;background:#111214}
+.case.ironova :is(.iron-figure,.iron-cover) figcaption{font-size:16px;line-height:1.5;color:var(--iron-muted);padding:16px 0 0;text-align:left;background:#0b0c0e}
+.case.ironova .iron-cover.iron-intro-video{margin-top:48px;border-radius:16px 16px 0 0}
+.case.ironova .iron-after-figure{margin-top:38px}
+.case.ironova .iron-story>section#workflow{padding-bottom:30px}
+.case.ironova .iron-copy{max-width:980px}
